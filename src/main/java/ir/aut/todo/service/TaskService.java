@@ -51,6 +51,9 @@ public final class TaskService {
     /** Null preserves a field. An empty deadline removes it. */
     public Task edit(long id, String title, String priority, String due) {
         Task old = get(id);
+        if (due != null && !due.isEmpty() && Text.trim(due).isEmpty()) {
+            throw invalidDate();
+        }
         Task updated = old.revise(
                 title == null ? old.title() : new Title(title),
                 priority == null ? old.priority() : Priority.parse(priority),
