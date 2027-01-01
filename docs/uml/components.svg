@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="917" viewBox="0 0 1080 917" role="img">
+<title>components</title>
+<defs>
+<marker id="arr" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9" fill="none" stroke="#242424" stroke-width="1.15"/></marker>
+<marker id="tri" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M1 1 L14 7 L1 13Z" fill="white" stroke="#242424"/></marker>
+<marker id="call" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9Z" fill="#242424" stroke="#242424"/></marker>
+<marker id="diamond" markerWidth="17" markerHeight="12" refX="1" refY="6" orient="auto"><path d="M1 6 L8 1 L15 6 L8 11Z" fill="#242424"/></marker>
+</defs>
+<rect x="11" y="10" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="11" y="10" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="261" y="24" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="253" y="31" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="253" y="47" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="133" y="35" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="133" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">ir.aut.todo</text>
+<text xml:space="preserve" x="162" y="107" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Main.create(Clock)</text>
+<text xml:space="preserve" x="162" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Main.Application.cli(…)</text>
+<text xml:space="preserve" x="162" y="171" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Main.main(String[])</text>
+<rect x="767" y="10" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="767" y="10" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="1017" y="24" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="1009" y="31" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="1009" y="47" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="889" y="35" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="889" y="61" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">cli</text>
+<text xml:space="preserve" x="918" y="107" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">TodoCli</text>
+<text xml:space="preserve" x="918" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Terminal input and output</text>
+<text xml:space="preserve" x="918" y="171" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Error messages</text>
+<rect x="389" y="331" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="389" y="331" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="639" y="345" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="631" y="352" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="631" y="368" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="511" y="356" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="511" y="382" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">service</text>
+<text xml:space="preserve" x="540" y="428" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">AuthService · Session</text>
+<text xml:space="preserve" x="540" y="460" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">ListService · TaskService</text>
+<text xml:space="preserve" x="540" y="492" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Summary · Overdue</text>
+<rect x="767" y="719" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="767" y="719" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="1017" y="733" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="1009" y="740" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="1009" y="756" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="889" y="744" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="889" y="770" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">domain</text>
+<text xml:space="preserve" x="918" y="816" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">User · TodoList · Task</text>
+<text xml:space="preserve" x="918" y="848" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Value types · Priority</text>
+<text xml:space="preserve" x="918" y="880" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Text · RuleViolation</text>
+<rect x="389" y="719" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="389" y="719" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="639" y="733" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="631" y="740" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="631" y="756" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="511" y="744" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="511" y="770" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">repository</text>
+<text xml:space="preserve" x="540" y="816" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">UserRepository</text>
+<text xml:space="preserve" x="540" y="848" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">ListLookup · ListRepository</text>
+<text xml:space="preserve" x="540" y="880" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">TaskLookup · TaskRepository</text>
+<rect x="11" y="719" width="302" height="184" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="11" y="719" width="302" height="67" rx="0" fill="#2e2e2e" stroke="#484848" stroke-width="1.6"/>
+<rect x="261" y="733" width="32" height="39" rx="0" fill="none" stroke="white" stroke-width="1.6"/>
+<rect x="253" y="740" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<rect x="253" y="756" width="17" height="9" rx="0" fill="#2e2e2e" stroke="white" stroke-width="1.6"/>
+<text xml:space="preserve" x="133" y="744" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="white">«component»</text>
+<text xml:space="preserve" x="133" y="770" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">repository.memory</text>
+<text xml:space="preserve" x="162" y="816" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">MemoryUsers</text>
+<text xml:space="preserve" x="162" y="848" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">MemoryLists</text>
+<text xml:space="preserve" x="162" y="880" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">MemoryTasks</text>
+<path d="M313 95H767" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="540" y="80" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«create»  Application.cli(…)</text>
+<path d="M159 194V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="114.15625" y="519" width="89.6875" height="22" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="159" y="537" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«create»</text>
+<path d="M264 194V419H389" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="326" y="407" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«create»</text>
+<path d="M806 194V256H581V331" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="700" y="241" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«call»</text>
+<path d="M1031 194V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="998.40625" y="465" width="65.1875" height="22" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="1031" y="483" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«use»</text>
+<path d="M929 194V605H646V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="527.46875" y="571" width="267.0625" height="21" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="661" y="588" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="400" fill="#141414">«catch» RepositoryException</text>
+<path d="M691 418H841V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="757" y="405" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«use»</text>
+<path d="M488 515V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="455.40625" y="604" width="65.1875" height="22" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="488" y="622" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«use»</text>
+<path d="M313 808H389" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<path d="M691 808H767" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="729" y="791" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="400" fill="#141414">«use»</text>
+<path d="M261 719V668H881V719" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="359" y="654" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">«store»</text>
+</svg>

@@ -72,3 +72,11 @@ Total: 143 checks passed
 Repository and CLI: 43 checks passed
 Regression: 38 checks passed
 ```
+
+
+## Project documentation
+
+- [Final report](docs/AUT_TODO_Report_40113017.pdf)
+- [Domain stories](docs/domain-stories/)
+- [UML diagrams](docs/uml/)
+- [Verification](docs/verification/)

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1116" viewBox="0 0 1080 1116" role="img">
+<title>deadline</title>
+<defs>
+<marker id="arr" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9" fill="none" stroke="#242424" stroke-width="1.15"/></marker>
+<marker id="tri" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M1 1 L14 7 L1 13Z" fill="white" stroke="#242424"/></marker>
+<marker id="call" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9Z" fill="#242424" stroke="#242424"/></marker>
+<marker id="diamond" markerWidth="17" markerHeight="12" refX="1" refY="6" orient="auto"><path d="M1 6 L8 1 L15 6 L8 11Z" fill="#242424"/></marker>
+</defs>
+<circle cx="276" cy="21" r="12" fill="#262626" stroke="none" stroke-width="2"/>
+<path d="M276 33V65" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="30.5" y="65.0" width="491" height="66" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="276" y="105.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">خواندن مهلت جدید از پایانه</text>
+<path d="M276 131V171" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M17.0 219L276 171.0L535.0 219L276 267.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="226.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">پایان ورودی؟</text>
+<rect x="602.0" y="183.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="226.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">خروج از برنامه بدون ثبت تغییر</text>
+<path d="M535 219H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="208" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">بله</text>
+<path d="M1024 219H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="219" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="219" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 267V296" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="288" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">خیر</text>
+<path d="M17.0 344L276 296.0L535.0 344L276 392.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="351.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">ورودی خالی است؟</text>
+<rect x="602.0" y="308.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="351.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">حفظ مهلت قبلی حتی اگر گذشته باشد</text>
+<path d="M535 344H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="333" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">بله</text>
+<path d="M1024 344H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="344" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="344" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 392V421" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="413" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">خیر</text>
+<path d="M17.0 469L276 421.0L535.0 469L276 517.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="476.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">علامت منفی است؟</text>
+<rect x="602.0" y="433.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="476.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">حذف مهلت در نسخهٔ جدید</text>
+<path d="M535 469H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="458" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">بله</text>
+<path d="M1024 469H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="469" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="469" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 517V546" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="538" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">خیر</text>
+<path d="M17.0 594L276 546.0L535.0 594L276 642.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="601.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">فقط فاصله است؟</text>
+<rect x="602.0" y="558.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="601.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">رد ورودی پیش از بررسی عنوان</text>
+<path d="M535 594H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="583" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">بله</text>
+<path d="M1024 594H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="594" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="594" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 642V671" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="663" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">خیر</text>
+<path d="M17.0 719L276 671.0L535.0 719L276 767.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="726.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">قالب درست است؟</text>
+<rect x="602.0" y="683.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="726.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">رد ورودی با قالب نامعتبر</text>
+<path d="M535 719H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="708" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">خیر</text>
+<path d="M1024 719H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="719" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="719" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 767V796" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="788" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">بله</text>
+<path d="M17.0 844L276 796.0L535.0 844L276 892.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="851.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">روز تقویمی معتبر است؟</text>
+<rect x="602.0" y="808.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="851.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">رد تاریخ ناممکن در تقویم میلادی</text>
+<path d="M535 844H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="833" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">خیر</text>
+<path d="M1024 844H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="844" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="844" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 892V921" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="913" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">بله</text>
+<path d="M17.0 969L276 921.0L535.0 969L276 1017.0Z" stroke="#363636" stroke-width="1.9" fill="#f4f4f4" stroke-linejoin="round"/>
+<text xml:space="preserve" x="276" y="976.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">تاریخ پیش از امروز است؟</text>
+<rect x="602.0" y="933.0" width="422" height="72" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="813" y="976.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">رد مهلت گذشته</text>
+<path d="M535 969H602" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="569" y="958" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="400" fill="#141414">بله</text>
+<path d="M1024 969H1049" stroke="#363636" stroke-width="1.35" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="1062" cy="969" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="1062" cy="969" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<path d="M276 1017V1046" stroke="#363636" stroke-width="1.55" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="310" y="1038" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="20" font-weight="400" fill="#141414">خیر</text>
+<rect x="31.5" y="1046.0" width="489" height="56" rx="14" fill="white" stroke="#232323" stroke-width="1.6"/>
+<text xml:space="preserve" x="276" y="1081.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="21" font-weight="700" fill="#141414">انتخاب تاریخ امروز یا آینده</text>
+<path d="M520.5 1074H597" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="610" cy="1074" r="13" fill="white" stroke="#252525" stroke-width="2"/>
+<circle cx="610" cy="1074" r="8" fill="#252525" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="802" y="102.0" text-anchor="middle" font-family="Noto Sans Arabic, Tahoma, Arial, sans-serif" direction="rtl" font-size="24" font-weight="700" fill="#141414">اثر هر شاخه بر ویرایش</text>
+<text xml:space="preserve" x="436" y="784" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">YYYY-MM-DD</text>
+<text xml:space="preserve" x="461" y="913" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">LocalDate.parse</text>
+<text xml:space="preserve" x="469" y="1038" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">LocalDate.now(clock)</text>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1182" viewBox="0 0 1080 1182" role="img">
+<title>integrated</title>
+<defs>
+<marker id="arr" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9" fill="none" stroke="#242424" stroke-width="1.15"/></marker>
+<marker id="tri" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M1 1 L14 7 L1 13Z" fill="white" stroke="#242424"/></marker>
+<marker id="call" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9Z" fill="#242424" stroke="#242424"/></marker>
+<marker id="diamond" markerWidth="17" markerHeight="12" refX="1" refY="6" orient="auto"><path d="M1 6 L8 1 L15 6 L8 11Z" fill="#242424"/></marker>
+</defs>
+<rect x="6" y="6" width="645" height="109" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="6" y="6" width="153" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="17" y="27" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">ir.aut.todo</text>
+<rect x="678" y="6" width="396" height="109" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="678" y="6" width="65" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="689" y="27" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">cli</text>
+<rect x="27" y="42" width="176" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="115.0" y="78.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Main</text>
+<rect x="327" y="42" width="300" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="477.0" y="62" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«record»</text>
+<text xml:space="preserve" x="477.0" y="85" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Main.Application</text>
+<rect x="733" y="42" width="286" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="876.0" y="78.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">TodoCli</text>
+<path d="M203 71H327" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="265" y="60" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">«create»</text>
+<path d="M627 71H733" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="639.0390625" y="44" width="81.921875" height="20" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="680" y="60" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">«create»</text>
+<rect x="6" y="145" width="1068" height="292" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="6" y="145" width="109" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="17" y="166" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">service</text>
+<rect x="25" y="187" width="222" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="136.0" y="223.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Session</text>
+<rect x="364" y="187" width="248" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="488.0" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«record»</text>
+<text xml:space="preserve" x="488.0" y="230" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">ListService.Summary</text>
+<rect x="669" y="187" width="261" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="799.5" y="207" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«record»</text>
+<text xml:space="preserve" x="799.5" y="230" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">TaskService.Overdue</text>
+<rect x="28" y="326" width="221" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="138.5" y="362.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">AuthService</text>
+<rect x="370" y="326" width="238" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="489.0" y="362.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">ListService</text>
+<rect x="723" y="326" width="233" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="839.5" y="362.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">TaskService</text>
+<rect x="834" y="389" width="213" height="36" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="940.5" y="414.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="#141414">java.time.Clock</text>
+<path d="M103 326V245" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M422 326V289H169V245" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M754 326V274H222V245" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M480 326V245" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M805 326V245" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M956 353H1020V389" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M877 100V131H288V305H205V326" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M907 100V137H638V303H571V326" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M964 100V295H906V326" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="89" y="264" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="155" y="264" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="208" y="264" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="189" y="320" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="555" y="320" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="890" y="320" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="1006" y="382" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<rect x="6" y="473" width="1068" height="232" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="6" y="473" width="142" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="17" y="494" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">repository</text>
+<rect x="26" y="524" width="259" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="155.5" y="544" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«exception»</text>
+<text xml:space="preserve" x="155.5" y="567" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">RepositoryException</text>
+<path d="M789 100V119H338V506H213V524" stroke="#363636" stroke-width="1.45" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<rect x="215.46875" y="483" width="71.0625" height="19" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="251" y="498" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">«catch»</text>
+<rect x="395" y="524" width="246" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="518.0" y="544" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«interface»</text>
+<text xml:space="preserve" x="518.0" y="567" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">ListLookup</text>
+<rect x="736" y="524" width="246" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="859.0" y="544" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«interface»</text>
+<text xml:space="preserve" x="859.0" y="567" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">TaskLookup</text>
+<rect x="40" y="629" width="240" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="160.0" y="649" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«interface»</text>
+<text xml:space="preserve" x="160.0" y="672" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">UserRepository</text>
+<rect x="380" y="629" width="273" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="516.5" y="649" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«interface»</text>
+<text xml:space="preserve" x="516.5" y="672" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">ListRepository</text>
+<rect x="724" y="629" width="269" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="858.5" y="649" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«interface»</text>
+<text xml:space="preserve" x="858.5" y="672" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">TaskRepository</text>
+<path d="M232 384V417H319V606H159V629" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M396 384V445H355V658H380" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M756 384V450H1018V658H993" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M498 384V464H857V524" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M806 384V455H519V524" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M519 629V582" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M857 629V582" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)"/>
+<text xml:space="preserve" x="144" y="624" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="366" y="649" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="1006" y="649" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="841" y="514" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="503" y="514" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<rect x="6" y="729" width="1068" height="125" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="6" y="729" width="219" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="17" y="750" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">repository.memory</text>
+<rect x="40" y="777" width="240" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="160.0" y="813.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">MemoryUsers</text>
+<rect x="380" y="777" width="273" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="516.5" y="813.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">MemoryLists</text>
+<rect x="724" y="777" width="269" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="858.5" y="813.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">MemoryTasks</text>
+<path d="M261 777V687" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<path d="M519 777V687" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<path d="M857 777V687" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<rect x="6" y="887" width="1068" height="286" rx="2" fill="#f7f7f7" stroke="#a0a0a0" stroke-width="1.2"/>
+<rect x="6" y="887" width="98" height="28" rx="0" fill="#343434" stroke="none" stroke-width="1.6"/>
+<text xml:space="preserve" x="17" y="908" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="20" font-weight="700" fill="white">domain</text>
+<rect x="40" y="933" width="240" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="160.0" y="969.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">User</text>
+<rect x="380" y="933" width="273" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="516.5" y="969.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">TodoList</text>
+<rect x="724" y="933" width="269" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="858.5" y="969.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Task</text>
+<path d="M261 835V933" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="288" y="914" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">0..*</text>
+<text xml:space="preserve" x="282" y="866" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M519 835V933" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="546" y="914" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">0..*</text>
+<text xml:space="preserve" x="540" y="866" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M857 835V933" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="884" y="914" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">0..*</text>
+<text xml:space="preserve" x="878" y="866" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M280 964H380" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-start="url(#diamond)"/>
+<text xml:space="preserve" x="292" y="950" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="359" y="950" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">0..*</text>
+<path d="M653 964H724" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-start="url(#diamond)"/>
+<text xml:space="preserve" x="665" y="950" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="703" y="950" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">0..*</text>
+<rect x="40" y="1035" width="240" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="160.0" y="1071.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">PasswordHash</text>
+<rect x="380" y="1035" width="273" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="516.5" y="1071.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">ListName</text>
+<rect x="704" y="1035" width="163" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="785.5" y="1071.0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Title</text>
+<rect x="890" y="1035" width="164" height="58" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="972.0" y="1055" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«enumeration»</text>
+<text xml:space="preserve" x="972.0" y="1078" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="700" fill="#141414">Priority</text>
+<path d="M160 991V1035" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-start="url(#diamond)"/>
+<text xml:space="preserve" x="181" y="1021" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M519 991V1035" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-start="url(#diamond)"/>
+<text xml:space="preserve" x="540" y="1021" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M787 991V1035" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-start="url(#diamond)"/>
+<text xml:space="preserve" x="808" y="1021" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<path d="M971 991V1035" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="992" y="1021" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#141414">1</text>
+<rect x="100" y="1114" width="242" height="43" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="221.0" y="1142.5" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="700" fill="#141414">RuleViolation</text>
+<rect x="490" y="1114" width="195" height="43" rx="0" fill="#ffffff" stroke="#484848" stroke-width="1.6"/>
+<text xml:space="preserve" x="587.5" y="1142.5" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="700" fill="#141414">Text</text>
+<path d="M490 1136H342" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="416" y="1128" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="#141414">«throw»</text>
+<path d="M209 1093V1114" stroke="#363636" stroke-width="1.3" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M576 1093V1114" stroke="#363636" stroke-width="1.3" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M787 1093V1136H685" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M970 1093V1155H685" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+</svg>

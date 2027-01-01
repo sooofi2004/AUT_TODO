@@ -1,0 +1,15 @@
+US01   10 checks   PASS
+US02    9 checks   PASS
+US03   14 checks   PASS
+US04   11 checks   PASS
+US05    7 checks   PASS
+US06   11 checks   PASS
+US07   24 checks   PASS
+US08    7 checks   PASS
+US09   18 checks   PASS
+US10   11 checks   PASS
+US11   10 checks   PASS
+US12   11 checks   PASS
+Total: 143 checks passed
+Repository and CLI: 43 checks passed
+Regression: 38 checks passed
