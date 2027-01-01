@@ -1,14 +1,19 @@
 package ir.aut.todo.domain;
 
-import java.util.regex.Pattern;
-
 public final class Text {
-    private static final Pattern EDGES = Pattern.compile("(?U)^\\s+|\\s+$");
-
     private Text() {}
 
     public static String trim(String value) {
-        return value == null ? "" : EDGES.matcher(value).replaceAll("");
+        if (value == null) return "";
+        int first = 0;
+        int end = value.length();
+        while (first < end && space(value.charAt(first))) first++;
+        while (end > first && space(value.charAt(end - 1))) end--;
+        return value.substring(first, end);
+    }
+
+    private static boolean space(char ch) {
+        return Character.isSpaceChar(ch) || (ch >= '\t' && ch <= '\r') || ch == 0x85;
     }
 
     static String checked(String input, int limit, String field) {
