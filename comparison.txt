@@ -1,0 +1,124 @@
+2027-01-01T10:17:41.344503+00:00
+Linux 6.18.64 x86_64
+TZ=UTC JAVA_TOOL_OPTIONS=-Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Clock.fixed 2028-02-28T12:00:00Z UTC
+All user data is synthetic. The .in files include test-only example strings for the in-memory accounts.
+$ java -version
+exit_code=0
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+
+Snapshot initial 93dfcca9bf360de106b994fd0e0819a1bf18e5b6 extracted into an empty directory.
+$ sh todo test
+exit_code=0
+stdout=initial.tests.txt bytes=313 sha256=dbcb75f06cacc00560413d0813ed8aaf30f2126a7eda1057b67b2fefa6247a55
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=baseline.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=baseline-initial.out bytes=7595 sha256=301f7bfef6b829afce8e1f4ab7672684cc1bcb5a811d3515f3c28ba8f4e4fb25
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=whitespace.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=whitespace-initial.out bytes=2794 sha256=b20e6c1c8ddf607b71f17c67a75e52f92188e106431220fae5945afc77a2cc94
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=digits.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=fa -Duser.country=IR -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=digits-initial.out bytes=2460 sha256=d9fdfee524c08a5ba6a1aee09256a78efc6530d7ec85a2cda44939bd1e4ab545
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+
+Snapshot layered 2edc8292d6cb05236b5af13db97ce9cf15c8f1ae extracted into an empty directory.
+$ sh todo test
+exit_code=0
+stdout=layered.tests.txt bytes=313 sha256=dbcb75f06cacc00560413d0813ed8aaf30f2126a7eda1057b67b2fefa6247a55
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=baseline.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=baseline-layered.out bytes=7595 sha256=301f7bfef6b829afce8e1f4ab7672684cc1bcb5a811d3515f3c28ba8f4e4fb25
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=whitespace.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=whitespace-layered.out bytes=2794 sha256=b20e6c1c8ddf607b71f17c67a75e52f92188e106431220fae5945afc77a2cc94
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=digits.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=fa -Duser.country=IR -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=digits-layered.out bytes=2460 sha256=d9fdfee524c08a5ba6a1aee09256a78efc6530d7ec85a2cda44939bd1e4ab545
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+
+Snapshot final f28930924d5cb47c1d197d602919210582d94249 extracted into an empty directory.
+$ sh todo test
+exit_code=0
+stdout=final.tests.txt bytes=379 sha256=70b52b8ac3f62ba3adb44cf1e2591118631056866bf298f84a38ad6c6a8a4be2
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=baseline.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=baseline-final.out bytes=7595 sha256=301f7bfef6b829afce8e1f4ab7672684cc1bcb5a811d3515f3c28ba8f4e4fb25
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=whitespace.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=en -Duser.country=US -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=whitespace-final.out bytes=2793 sha256=4dce7f951e6a98d802bc01473b8c36d49485ba568afb7d1fda5de98f0b8a6a6e
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+stdin=digits.in
+$ java -Dfile.encoding=UTF-8 -Duser.language=fa -Duser.country=IR -cp build/todo.jar FixedReplay.java
+exit_code=0
+stdout=digits-final.out bytes=2456 sha256=e0dfdddb47582b631dd1f93f36133cd2c9e39bb31d7353ae98aaf185aa182be4
+stderr: Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US -Duser.timezone=UTC
+$ cmp -s baseline-initial.out baseline-layered.out
+exit_code=0
+IDENTICAL
+$ cmp -s baseline-layered.out baseline-final.out
+exit_code=0
+IDENTICAL
+$ cmp -s baseline-initial.out baseline-final.out
+exit_code=0
+IDENTICAL
+$ cmp -s whitespace-initial.out whitespace-layered.out
+exit_code=0
+IDENTICAL
+$ cmp -s whitespace-layered.out whitespace-final.out
+exit_code=1
+DIFFERENT
+$ diff -u --label whitespace-layered.out --label whitespace-final.out whitespace-layered.out whitespace-final.out
+exit_code=1
+stdout=whitespace-layered-final.diff bytes=1474 sha256=e5e8d996cd9dd60a84a02113865d3e004ed5ece9d13e39d8755384d97b0a4ad6
+$ cmp -s whitespace-initial.out whitespace-final.out
+exit_code=1
+DIFFERENT
+$ diff -u --label whitespace-initial.out --label whitespace-final.out whitespace-initial.out whitespace-final.out
+exit_code=1
+stdout=whitespace-initial-final.diff bytes=1474 sha256=4c5e970dfbafcc470b60611afb81ac03733e5cef7cf71758ef7fa5f1c937a1b6
+$ cmp -s digits-initial.out digits-layered.out
+exit_code=0
+IDENTICAL
+$ cmp -s digits-layered.out digits-final.out
+exit_code=1
+DIFFERENT
+$ diff -u --label digits-layered.out --label digits-final.out digits-layered.out digits-final.out
+exit_code=1
+stdout=digits-layered-final.diff bytes=1705 sha256=d272c1ac9a4174b9009f931a96f25bc740de129ab7a3386d1ecb2700a07173fe
+$ cmp -s digits-initial.out digits-final.out
+exit_code=1
+DIFFERENT
+$ diff -u --label digits-initial.out --label digits-final.out digits-initial.out digits-final.out
+exit_code=1
+stdout=digits-initial-final.diff bytes=1705 sha256=484704ab1d4f4166cbcb65e8c1ffebb83fa74b491589c6de2aee798a9e730fca

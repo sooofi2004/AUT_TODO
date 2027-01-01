@@ -1,0 +1,13 @@
+Base f28930924d5cb47c1d197d602919210582d94249
+24 production files, 3 tests, todo and .gitignore match Git byte for byte. Local additions: docs/ and README.md.
+22 titles, 8 branch tips match git ls-remote, 8 merge trees match the PR audit. main and develop have identical content.
+12 composite domain stories, 119 separate alternative paths, 262 manifest links, matching condition and activity labels.
+10 UML pairs. Integrated class view covers 27 Java types. Matched 29 service constructors, public service methods and repository method signatures.
+22 embedded figure source PDFs identical to delivered originals. 141 one-page diagram PDFs with vector content.
+Inkscape layout checks on matching SVGs: 2499 domain and 461 UML text boxes, no reported overlaps or clipping.
+6 recorded builds and test runs: 143 + 43 + 38 = 224 each. Both JDKs: independent 4863 responses and JAR smoke tests passed.
+3 reproducible inputs, 9 output byte counts, SHA-256 and cmp checks verified. 5 matching comparisons, 4 expected differences.
+Report SHA-256 eb465a2ec6891e769ffba3e1ea7453a45b846db184b66c6caeaa03d135bffec7
+Report: 46 nonblank pages, 22 figures, 11 tables. 91 resolved internal links and 24 GitHub link occurrences checked against Git objects and recorded PRs.
+435 relative Markdown links checked. No build directory, Git metadata, IDE cache, symlinks or compiled classes in package.
+PASS
