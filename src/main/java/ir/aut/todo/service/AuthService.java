@@ -1,13 +1,14 @@
 package ir.aut.todo.service;
 
 import ir.aut.todo.domain.*;
+import ir.aut.todo.repository.*;
 
 public final class AuthService {
-    private final Memory db;
+    private final UserRepository users;
     private final Session session;
 
-    public AuthService(Memory db, Session session) {
-        this.db = db;
+    public AuthService(UserRepository users, Session session) {
+        this.users = users;
         this.session = session;
     }
 
@@ -22,19 +23,18 @@ public final class AuthService {
     public void register(String name, String password) {
         requireGuest();
         String username = Text.username(name);
-        if (db.users.containsKey(username)) {
+        if (users.find(username).isPresent()) {
             throw new RuleViolation("این نام کاربری قبلاً ثبت شده است.");
         }
         User user = User.register(username, password);
-        db.users.put(username, user);
+        users.add(user);
     }
 
     public void login(String name, String password) {
         requireGuest();
-        User user = db.users.get(Text.trim(name));
-        if (user == null || !user.accepts(password)) {
-            throw new RuleViolation("نام کاربری یا رمز عبور نادرست است.");
-        }
+        User user = users.find(Text.trim(name))
+                .filter(account -> account.accepts(password))
+                .orElseThrow(() -> new RuleViolation("نام کاربری یا رمز عبور نادرست است."));
         session.open(user.username());
     }
 
