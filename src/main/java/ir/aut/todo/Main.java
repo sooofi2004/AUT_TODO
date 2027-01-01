@@ -2,6 +2,7 @@ package ir.aut.todo;
 
 import ir.aut.todo.cli.TodoCli;
 import ir.aut.todo.service.*;
+import ir.aut.todo.repository.memory.*;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.time.Clock;
@@ -16,10 +17,13 @@ public final class Main {
     }
 
     public static Application create(Clock clock) {
-        Memory db = new Memory();
+        var users = new MemoryUsers();
+        var lists = new MemoryLists();
+        var tasks = new MemoryTasks();
         Session session = new Session();
-        return new Application(new AuthService(db, session),
-                new ListService(db, session), new TaskService(db, session, clock));
+        return new Application(new AuthService(users, session),
+                new ListService(lists, tasks, session),
+                new TaskService(tasks, lists, session, clock));
     }
 
     public static void main(String[] args) throws IOException {
