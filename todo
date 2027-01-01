@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+mode=${1:-run}
+case "$mode" in
+    run|build|test) ;;
+    *) echo "Usage: ./todo [run|build|test]" >&2; exit 2 ;;
+esac
+mkdir -p build
+classes=$(mktemp -d build/classes.XXXXXXXX)
+trap 'rm -rf "$classes"' EXIT
+find src/main/java -name '*.java' | sort > "$classes/main.txt"
+compile() {
+    java -m jdk.compiler/com.sun.tools.javac.Main -source 17 -target 17 -Xlint:-options -encoding UTF-8 -d "$classes" "$@"
+}
+compile @"$classes/main.txt"
+java -m jdk.jartool/sun.tools.jar.Main --create --file build/todo.jar \
+    --main-class ir.aut.todo.Main -C "$classes" ir
+case "$mode" in
+    run) java -Dfile.encoding=UTF-8 -jar build/todo.jar ;;
+    test)
+        find src/test/java -name '*.java' | sort > "$classes/test.txt"
+        compile -cp "$classes" @"$classes/test.txt"
+        java -Dfile.encoding=UTF-8 -cp "$classes" ir.aut.todo.AcceptanceTest
+        ;;
+esac
