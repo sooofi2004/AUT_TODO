@@ -1,6 +1,7 @@
 package ir.aut.todo.service;
 
 import ir.aut.todo.domain.*;
+import ir.aut.todo.repository.*;
 import java.time.Clock;
 import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
@@ -10,27 +11,26 @@ import java.util.List;
 public final class TaskService {
     public record Overdue(String listName, Task task) {}
 
-    private final Memory db;
+    private final TaskRepository tasks;
+    private final ListLookup lists;
     private final Session session;
     private final Clock clock;
 
-    public TaskService(Memory db, Session session, Clock clock) {
-        this.db = db;
+    public TaskService(TaskRepository tasks, ListLookup lists, Session session, Clock clock) {
+        this.tasks = tasks;
+        this.lists = lists;
         this.session = session;
         this.clock = clock;
     }
 
     private TodoList owned(long listId) {
         String owner = session.requireUser();
-        TodoList list = db.lists.get(listId);
-        if (list == null || !owner.equals(list.owner())) throw RuleViolation.missing();
-        return list;
+        return lists.findOwned(listId, owner).orElseThrow(RuleViolation::missing);
     }
 
     public Task get(long id) {
         session.requireUser();
-        Task task = db.tasks.get(id);
-        if (task == null) throw RuleViolation.missing();
+        Task task = tasks.find(id).orElseThrow(RuleViolation::missing);
         owned(task.listId());
         return task;
     }
@@ -40,14 +40,12 @@ public final class TaskService {
         Title checkedTitle = new Title(title);
         Priority checkedPriority = Priority.parse(priority);
         LocalDate checkedDue = deadline(due);
-        Task task = new Task(db.nextTask++, listId, checkedTitle, checkedPriority, checkedDue, false);
-        db.tasks.put(task.id(), task);
-        return task;
+        return tasks.create(listId, checkedTitle, checkedPriority, checkedDue);
     }
 
     public List<Task> list(long listId) {
         owned(listId);
-        return db.tasks.values().stream().filter(t -> t.listId() == listId).toList();
+        return tasks.byList(listId);
     }
 
     /** Null preserves a field. An empty deadline removes it. */
@@ -57,26 +55,26 @@ public final class TaskService {
                 title == null ? old.title() : new Title(title),
                 priority == null ? old.priority() : Priority.parse(priority),
                 due == null ? old.due() : deadline(due));
-        db.tasks.put(id, updated);
+        tasks.replace(updated);
         return updated;
     }
 
     public Task mark(long id, boolean done) {
         Task updated = get(id).mark(done);
-        db.tasks.put(id, updated);
+        tasks.replace(updated);
         return updated;
     }
 
     public void delete(long id, boolean confirmed) {
         get(id);
-        if (confirmed) db.tasks.remove(id);
+        if (confirmed) tasks.delete(id);
     }
 
     public List<Overdue> overdue() {
         String owner = session.requireUser();
         LocalDate today = LocalDate.now(clock);
-        return db.lists.values().stream().filter(l -> l.owner().equals(owner))
-                .flatMap(l -> db.tasks.values().stream().filter(t -> t.listId() == l.id())
+        return lists.byOwner(owner).stream()
+                .flatMap(l -> tasks.byList(l.id()).stream()
                         .filter(t -> t.overdueOn(today))
                         .map(t -> new Overdue(l.name().value(), t)))
                 .sorted(Comparator.comparing((Overdue o) -> o.task().due())

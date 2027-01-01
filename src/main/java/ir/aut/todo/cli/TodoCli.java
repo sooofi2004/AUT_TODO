@@ -2,6 +2,7 @@ package ir.aut.todo.cli;
 
 import ir.aut.todo.domain.*;
 import ir.aut.todo.service.*;
+import ir.aut.todo.repository.RepositoryException;
 import java.io.*;
 import java.util.Arrays;
 import java.util.Locale;
@@ -34,6 +35,8 @@ public final class TodoCli {
                 dispatch(choice);
             } catch (RuleViolation e) {
                 out.println(e.getMessage());
+            } catch (RepositoryException e) {
+                out.println("دسترسی به داده‌ها ممکن نیست. دوباره تلاش کنید.");
             } catch (EOFException e) {
                 return;
             }
