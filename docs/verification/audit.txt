@@ -1,0 +1,13 @@
+2027-01-01 10:18:24.555128+00:00
+https://github.com/sooofi2004/AUT_TODO
+git clone --bare (read-only)
+git rev-list --count main = 22
+git diff --stat main develop = empty
+git merge-base main develop = 2b27d81f16313dcc883be0baae6b727553a66f57
+original branch point main~2 == develop~6 = 00ae9f9269fc5d724171c1d53993cd0b9eb7d205
+All 8 heads reachable from main. 8 closed, merged PRs. Current trees match recorded merges.
+Subject format checked for all commits. Longest subject: 69 characters.
+Tracked files: 30 (24 Java production, 3 tests, README.md, .gitignore, todo). No build products or private documents.
+heads / commits / pull records: branches.tsv, commits.tsv, pulls.json
+The GitHub merge SHA in an earlier PR is historical. current_merge identifies the matching content in the present DAG.
+source.sha256 lists all unchanged files of the public release except the locally extended README.md.

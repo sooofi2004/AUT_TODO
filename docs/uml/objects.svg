@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="775" viewBox="0 0 1080 775" role="img"><title>Object diagram • one open and one finished task</title>
+<defs>
+<marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M1 1 L9 4 L1 7" fill="none" stroke="#303030" stroke-width="1.3"/></marker>
+<marker id="tri" markerWidth="13" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M1 1 L12 6 L1 11Z" fill="white" stroke="#303030"/></marker>
+<marker id="diamond" markerWidth="15" markerHeight="10" refX="1" refY="5" orient="auto"><path d="M1 5 L7 1 L14 5 L7 9Z" fill="#111111"/></marker>
+</defs>
+<rect x="12" y="12" width="400" height="117" rx="7" fill="white" stroke="#9B9B9B" stroke-width="1.7"/>
+<rect x="13" y="13" width="398" height="56" rx="6" fill="#363636" stroke="none" stroke-width="1.7"/>
+<text x="212.0" y="33" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="15" font-weight="400" fill="white" text-decoration="none">«instance»</text>
+<text x="212.0" y="58" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="21" font-weight="700" fill="white" >s : Session</text>
+<path d="M142.425 62h139.15" stroke="white"/>
+<text x="26" y="108" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">user = &quot;ava&quot;</text>
+<rect x="579" y="12" width="490" height="151" rx="7" fill="white" stroke="#9B9B9B" stroke-width="1.7"/>
+<rect x="580" y="13" width="488" height="56" rx="6" fill="#363636" stroke="none" stroke-width="1.7"/>
+<text x="824.0" y="33" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="15" font-weight="400" fill="white" text-decoration="none">«instance»</text>
+<text x="824.0" y="58" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="21" font-weight="700" fill="white" >ava : User</text>
+<path d="M760.75 62h126.5" stroke="white"/>
+<text x="593" y="108" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">username = &quot;ava&quot;</text>
+<text x="593" y="142" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">passwordHash = h1</text>
+<path d="M412 78H579" fill="none" stroke="#303030" stroke-width="2" stroke-linejoin="round"/>
+<text x="493" y="62" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="18" font-weight="400" fill="#303030" text-decoration="none">signed in</text>
+<rect x="300" y="254" width="480" height="185" rx="7" fill="white" stroke="#9B9B9B" stroke-width="1.7"/>
+<rect x="301" y="255" width="478" height="56" rx="6" fill="#363636" stroke="none" stroke-width="1.7"/>
+<text x="540.0" y="275" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="15" font-weight="400" fill="white" text-decoration="none">«instance»</text>
+<text x="540.0" y="300" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="21" font-weight="700" fill="white" >course : TodoList</text>
+<path d="M432.475 304h215.05" stroke="white"/>
+<text x="314" y="350" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">id = 1</text>
+<text x="314" y="384" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">owner = &quot;ava&quot;</text>
+<text x="314" y="418" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">name = ListName(&quot;AUT&quot;)</text>
+<path d="M821 163V211H541V254" fill="none" stroke="#303030" stroke-width="2" stroke-linejoin="round"/>
+<rect x="12" y="470" width="489" height="287" rx="7" fill="white" stroke="#9B9B9B" stroke-width="1.7"/>
+<rect x="13" y="471" width="487" height="56" rx="6" fill="#363636" stroke="none" stroke-width="1.7"/>
+<text x="256.5" y="491" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="15" font-weight="400" fill="white" text-decoration="none">«instance»</text>
+<text x="256.5" y="516" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="21" font-weight="700" fill="white" >a : Task</text>
+<path d="M205.9 520h101.2" stroke="white"/>
+<text x="26" y="566" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">id = 1</text>
+<text x="26" y="600" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">listId = 1</text>
+<text x="26" y="634" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">title = Title(&quot;Read&quot;)</text>
+<text x="26" y="668" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">priority = HIGH</text>
+<text x="26" y="702" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">due = 2028-02-28</text>
+<text x="26" y="736" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">done = false</text>
+<rect x="580" y="470" width="488" height="287" rx="7" fill="white" stroke="#9B9B9B" stroke-width="1.7"/>
+<rect x="581" y="471" width="486" height="56" rx="6" fill="#363636" stroke="none" stroke-width="1.7"/>
+<text x="824.0" y="491" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" direction="ltr" font-size="15" font-weight="400" fill="white" text-decoration="none">«instance»</text>
+<text x="824.0" y="516" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="21" font-weight="700" fill="white" >b : Task</text>
+<path d="M773.4 520h101.2" stroke="white"/>
+<text x="594" y="566" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">id = 2</text>
+<text x="594" y="600" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">listId = 1</text>
+<text x="594" y="634" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">title = Title(&quot;Submit&quot;)</text>
+<text x="594" y="668" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">priority = MEDIUM</text>
+<text x="594" y="702" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">due = null</text>
+<text x="594" y="736" text-anchor="start" font-family="DejaVu Sans Mono,monospace" direction="ltr" font-size="20" font-weight="400" fill="#111111" text-decoration="none">done = true</text>
+<path d="M300 351H237V470" fill="none" stroke="#303030" stroke-width="2" stroke-linejoin="round"/>
+<path d="M780 351H818V470" fill="none" stroke="#303030" stroke-width="2" stroke-linejoin="round"/>
+</svg>

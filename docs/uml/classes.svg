@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1170" viewBox="0 0 1080 1170" role="img">
+<title>classes</title>
+<defs>
+<marker id="arr" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9" fill="none" stroke="#242424" stroke-width="1.15"/></marker>
+<marker id="tri" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M1 1 L14 7 L1 13Z" fill="white" stroke="#242424"/></marker>
+<marker id="call" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9Z" fill="#242424" stroke="#242424"/></marker>
+<marker id="diamond" markerWidth="17" markerHeight="12" refX="1" refY="6" orient="auto"><path d="M1 6 L8 1 L15 6 L8 11Z" fill="#242424"/></marker>
+</defs>
+<rect x="8" y="8" width="486" height="154" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="8" width="486" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="251.0" y="28" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«bootstrap»</text>
+<text xml:space="preserve" x="251.0" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">Main</text>
+<text xml:space="preserve" x="21" y="90" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- Main()</text>
+<text xml:space="preserve" x="21" y="118" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ create(Clock): Application</text>
+<path d="M21 122h256.15625" stroke="#141414" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="21" y="146" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ main(String[]): void</text>
+<path d="M21 150h194.28125" stroke="#141414" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<rect x="8" y="192" width="486" height="267" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="192" width="486" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="251.0" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«record»</text>
+<text xml:space="preserve" x="251.0" y="236" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">Main.Application</text>
+<text xml:space="preserve" x="21" y="272" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- auth: AuthService</text>
+<text xml:space="preserve" x="21" y="298" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- lists: ListService</text>
+<text xml:space="preserve" x="21" y="324" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- tasks: TaskService</text>
+<path d="M8 333h486" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="21" y="365" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ Application(AuthService, ListService,</text>
+<text xml:space="preserve" x="43" y="391" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">TaskService)</text>
+<text xml:space="preserve" x="21" y="417" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ cli(BufferedReader, PrintWriter,</text>
+<text xml:space="preserve" x="43" y="443" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">Console): TodoCli</text>
+<rect x="562" y="8" width="510" height="346" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="562" y="8" width="510" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="817.0" y="28" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«boundary»</text>
+<text xml:space="preserve" x="817.0" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">TodoCli</text>
+<text xml:space="preserve" x="575" y="91" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- auth: AuthService</text>
+<text xml:space="preserve" x="575" y="120" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- lists: ListService</text>
+<text xml:space="preserve" x="575" y="149" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- tasks: TaskService</text>
+<text xml:space="preserve" x="575" y="178" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- input: BufferedReader</text>
+<text xml:space="preserve" x="575" y="207" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- out: PrintWriter</text>
+<text xml:space="preserve" x="575" y="236" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- console: Console [0..1]</text>
+<path d="M562 245h510" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="575" y="280" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ TodoCli(AuthService, ListService, TaskService,</text>
+<text xml:space="preserve" x="597" y="309" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">BufferedReader, PrintWriter, Console)</text>
+<text xml:space="preserve" x="575" y="338" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ run(): void</text>
+<path d="M242 162V192" stroke="#363636" stroke-width="1.6" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M494 289H562" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+<path d="M634 354V494H218V540" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M890 354V540" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="8" y="540" width="486" height="285" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="540" width="486" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="251.0" y="560" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«service»</text>
+<text xml:space="preserve" x="251.0" y="584" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">AuthService</text>
+<text xml:space="preserve" x="21" y="619" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- users: UserRepository</text>
+<text xml:space="preserve" x="21" y="644" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- session: Session</text>
+<path d="M8 653h486" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="21" y="684" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ AuthService(UserRepository, Session)</text>
+<text xml:space="preserve" x="21" y="709" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ active(): boolean</text>
+<text xml:space="preserve" x="21" y="734" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ register(String, String): void</text>
+<text xml:space="preserve" x="21" y="759" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ login(String, String): void</text>
+<text xml:space="preserve" x="21" y="784" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ logout(): void</text>
+<text xml:space="preserve" x="21" y="809" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- requireGuest(): void</text>
+<rect x="562" y="540" width="510" height="285" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="562" y="540" width="510" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="817.0" y="560" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«service»</text>
+<text xml:space="preserve" x="817.0" y="584" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">ListService</text>
+<text xml:space="preserve" x="575" y="619" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- lists: ListRepository</text>
+<text xml:space="preserve" x="575" y="644" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- tasks: TaskLookup</text>
+<text xml:space="preserve" x="575" y="669" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- session: Session</text>
+<path d="M562 678h510" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="575" y="709" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ ListService(ListRepository, TaskLookup, Session)</text>
+<text xml:space="preserve" x="575" y="734" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ get(long): TodoList</text>
+<text xml:space="preserve" x="575" y="759" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ create(String): TodoList</text>
+<text xml:space="preserve" x="575" y="784" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ summaries(): List&lt;Summary&gt;</text>
+<text xml:space="preserve" x="575" y="809" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ delete(long): void</text>
+<path d="M735 354V511H529V853H675V875" stroke="#363636" stroke-width="1.6" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="8" y="923" width="397" height="235" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="923" width="397" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="206.5" y="943" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«session»</text>
+<text xml:space="preserve" x="206.5" y="967" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">Session</text>
+<text xml:space="preserve" x="21" y="1002" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- user: String [0..1]</text>
+<path d="M8 1011h397" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="21" y="1042" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ Session()</text>
+<text xml:space="preserve" x="21" y="1067" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">~ requireUser(): String</text>
+<text xml:space="preserve" x="21" y="1092" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">~ active(): boolean</text>
+<text xml:space="preserve" x="21" y="1117" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">~ open(String): void</text>
+<text xml:space="preserve" x="21" y="1142" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">~ close(): void</text>
+<rect x="448" y="875" width="624" height="285" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="448" y="875" width="624" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="760.0" y="895" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«service»</text>
+<text xml:space="preserve" x="760.0" y="919" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">TaskService</text>
+<text xml:space="preserve" x="772" y="954" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- lists: ListLookup</text>
+<text xml:space="preserve" x="461" y="954" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- tasks: TaskRepository</text>
+<text xml:space="preserve" x="772" y="979" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- clock: Clock</text>
+<text xml:space="preserve" x="461" y="979" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">- session: Session</text>
+<path d="M448 988h624" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="461" y="1019" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ TaskService(TaskRepository, ListLookup, Session, Clock)</text>
+<text xml:space="preserve" x="772" y="1044" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ list(long): List&lt;Task&gt;</text>
+<text xml:space="preserve" x="461" y="1044" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ get(long): Task</text>
+<text xml:space="preserve" x="461" y="1069" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ add(long, String, String, String): Task</text>
+<text xml:space="preserve" x="461" y="1094" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ edit(long, String, String, String): Task</text>
+<text xml:space="preserve" x="772" y="1119" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ delete(long, boolean): void</text>
+<text xml:space="preserve" x="461" y="1119" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ mark(long, boolean): Task</text>
+<text xml:space="preserve" x="461" y="1144" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="21" font-weight="400" fill="#141414">+ overdue(): List&lt;Overdue&gt;</text>
+<path d="M129 825V923" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M959 825V841H372V923" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M448 1041H405" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="116" y="910" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="359" y="910" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="425" y="1030" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="202" y="528" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="875" y="528" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+<text xml:space="preserve" x="691" y="866" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="19" font-weight="400" fill="#141414">1</text>
+</svg>

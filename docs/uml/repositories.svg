@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="963" viewBox="0 0 1080 963" role="img">
+<title>repositories</title>
+<defs>
+<marker id="arr" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9" fill="none" stroke="#242424" stroke-width="1.15"/></marker>
+<marker id="tri" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M1 1 L14 7 L1 13Z" fill="white" stroke="#242424"/></marker>
+<marker id="call" markerWidth="13" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M1 1 L10 5 L1 9Z" fill="#242424" stroke="#242424"/></marker>
+<marker id="diamond" markerWidth="17" markerHeight="12" refX="1" refY="6" orient="auto"><path d="M1 6 L8 1 L15 6 L8 11Z" fill="#242424"/></marker>
+</defs>
+<rect x="8" y="8" width="494" height="132" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="8" width="494" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="255.0" y="28" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«interface»</text>
+<text xml:space="preserve" x="255.0" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">ListLookup</text>
+<text xml:space="preserve" x="21" y="93" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ findOwned(long, String): Optional&lt;TodoList&gt;</text>
+<text xml:space="preserve" x="21" y="124" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ byOwner(String): List&lt;TodoList&gt;</text>
+<rect x="553" y="8" width="519" height="101" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="553" y="8" width="519" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="812.5" y="28" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«interface»</text>
+<text xml:space="preserve" x="812.5" y="52" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">TaskLookup</text>
+<text xml:space="preserve" x="566" y="93" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ byList(long): List&lt;Task&gt;</text>
+<rect x="8" y="242" width="494" height="132" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="242" width="494" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="255.0" y="262" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«interface»</text>
+<text xml:space="preserve" x="255.0" y="286" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">ListRepository</text>
+<text xml:space="preserve" x="21" y="327" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ create(String, ListName): TodoList</text>
+<text xml:space="preserve" x="21" y="358" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ delete(long): void</text>
+<rect x="553" y="192" width="519" height="194" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="553" y="192" width="519" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="812.5" y="212" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«interface»</text>
+<text xml:space="preserve" x="812.5" y="236" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">TaskRepository</text>
+<text xml:space="preserve" x="566" y="277" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ find(long): Optional&lt;Task&gt;</text>
+<text xml:space="preserve" x="566" y="308" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ create(long, Title, Priority, LocalDate): Task</text>
+<text xml:space="preserve" x="566" y="339" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ replace(Task): void</text>
+<text xml:space="preserve" x="566" y="370" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ delete(long): void</text>
+<path d="M255 242V140" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M813 192V109" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)"/>
+<rect x="8" y="496" width="494" height="178" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="496" width="494" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="255.0" y="516" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«adapter»</text>
+<text xml:space="preserve" x="255.0" y="540" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">MemoryLists</text>
+<text xml:space="preserve" x="21" y="581" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">- lists: Map&lt;Long, TodoList&gt;</text>
+<text xml:space="preserve" x="21" y="612" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">- nextId: long</text>
+<path d="M8 621h494" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="21" y="658" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ MemoryLists()</text>
+<rect x="553" y="496" width="519" height="178" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="553" y="496" width="519" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="812.5" y="516" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«adapter»</text>
+<text xml:space="preserve" x="812.5" y="540" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">MemoryTasks</text>
+<text xml:space="preserve" x="566" y="581" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">- tasks: Map&lt;Long, Task&gt;</text>
+<text xml:space="preserve" x="566" y="612" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">- nextId: long</text>
+<path d="M553 621h519" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="566" y="658" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ MemoryTasks()</text>
+<path d="M255 496V374" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<path d="M813 496V386" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+<rect x="8" y="773" width="443" height="132" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="8" y="773" width="443" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="229.5" y="793" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«interface»</text>
+<text xml:space="preserve" x="229.5" y="817" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">UserRepository</text>
+<text xml:space="preserve" x="21" y="858" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ find(String): Optional&lt;User&gt;</text>
+<text xml:space="preserve" x="21" y="889" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ add(User): void</text>
+<rect x="621" y="767" width="451" height="147" rx="0" fill="white" stroke="#484848" stroke-width="1.6"/>
+<rect x="621" y="767" width="451" height="55" rx="0" fill="#242424" stroke="#242424" stroke-width="1.6"/>
+<text xml:space="preserve" x="846.5" y="787" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="17" font-weight="400" fill="white">«adapter»</text>
+<text xml:space="preserve" x="846.5" y="811" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="23" font-weight="700" fill="white">MemoryUsers</text>
+<text xml:space="preserve" x="634" y="852" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">- users: Map&lt;String, User&gt;</text>
+<path d="M621 861h451" stroke="#717171" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+<text xml:space="preserve" x="634" y="898" text-anchor="start" font-family="Liberation Sans, Arial, sans-serif" direction="ltr" font-size="22" font-weight="400" fill="#141414">+ MemoryUsers()</text>
+<path d="M621 840H451" stroke="#363636" stroke-width="1.9" fill="none" stroke-linejoin="round" marker-end="url(#tri)" stroke-dasharray="8 6"/>
+</svg>

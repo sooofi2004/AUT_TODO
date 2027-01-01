@@ -1,0 +1,162 @@
+[
+  {
+    "number": 1,
+    "merged": true,
+    "state": "closed",
+    "head": "design/domain",
+    "head_sha": "583f365d3bffc12dcc7b7918a7befe9005dd0643",
+    "base": "develop",
+    "base_sha": "d0ff21e731120834feb14f9568654d9d21a07691",
+    "merge_commit_sha": "7e578c0a3349debf951598581a7420cd6d9d131c",
+    "merged_at": "2027-01-01T05:26:27Z",
+    "title": "feat: Define the domain model and value constraints",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/1",
+    "current_merge": "2221231759fc6ee6a0587de9d18962f250e0b196",
+    "current_parents": [
+      "00ae9f9269fc5d724171c1d53993cd0b9eb7d205",
+      "8454e9c2cf85166fcde7af54ec14010f4ee2c837"
+    ],
+    "content_tree": "0a1657d7e9c1da1bb23b29ee5e7fa5ae756571f2",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 2,
+    "merged": true,
+    "state": "closed",
+    "head": "feature/initial",
+    "head_sha": "b83c56e38054f0cf6ee99248026be1e1ea890a51",
+    "base": "develop",
+    "base_sha": "7e578c0a3349debf951598581a7420cd6d9d131c",
+    "merge_commit_sha": "eb8d2477aee9f83696a5f3b66d5f569bdbc0c2e2",
+    "merged_at": "2027-01-01T05:27:10Z",
+    "title": "feat: Build the initial in-memory command line application",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/2",
+    "current_merge": "2b36e263e10c80b8e64643abd1389c279c62e8c7",
+    "current_parents": [
+      "2221231759fc6ee6a0587de9d18962f250e0b196",
+      "93dfcca9bf360de106b994fd0e0819a1bf18e5b6"
+    ],
+    "content_tree": "8746b3362eeee83859b9cba0fb727bf7d1c2e4ac",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 3,
+    "merged": true,
+    "state": "closed",
+    "head": "refactor/layers",
+    "head_sha": "10e09a2a571f339d79bce5b8b0bd8aa468e9f00e",
+    "base": "develop",
+    "base_sha": "eb8d2477aee9f83696a5f3b66d5f569bdbc0c2e2",
+    "merge_commit_sha": "5e758e6f8adfbaf63cb10debaa4344ba0567f3d1",
+    "merged_at": "2027-01-01T05:27:45Z",
+    "title": "refactor: Separate persistence behind repository interfaces",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/3",
+    "current_merge": "d0aa9a605a314ae0781dc380a999d8720e7f88e5",
+    "current_parents": [
+      "2b36e263e10c80b8e64643abd1389c279c62e8c7",
+      "2edc8292d6cb05236b5af13db97ce9cf15c8f1ae"
+    ],
+    "content_tree": "2068ca47bf448ec1f46f1f281bcf9c4616dc1079",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 4,
+    "merged": true,
+    "state": "closed",
+    "head": "test/verification",
+    "head_sha": "37fb4f7201796ead98d470693b20d6b4cda2073d",
+    "base": "develop",
+    "base_sha": "5e758e6f8adfbaf63cb10debaa4344ba0567f3d1",
+    "merge_commit_sha": "2d9381d2ec528c40044394a6798cf11a85656fa5",
+    "merged_at": "2027-01-01T05:28:06Z",
+    "title": "test: Verify storage contracts and interrupted commands",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/4",
+    "current_merge": "e391c119e86df84c820fc3e144f4fd180073e9bf",
+    "current_parents": [
+      "d0aa9a605a314ae0781dc380a999d8720e7f88e5",
+      "ecbc8356f35c94d785c5995ec4e5407da26c9b0b"
+    ],
+    "content_tree": "f89e0a94853b0ba69a623aa61a4799331df3dd31",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 5,
+    "merged": true,
+    "state": "closed",
+    "head": "docs/usage",
+    "head_sha": "54f4f3cc9747ef4941ef6efaa3f21dd457666e39",
+    "base": "develop",
+    "base_sha": "2d9381d2ec528c40044394a6798cf11a85656fa5",
+    "merge_commit_sha": "c600d50e2edbecf8cf7a1efd692e469cb43c1d2b",
+    "merged_at": "2027-01-01T05:28:27Z",
+    "title": "docs: Document setup, commands and package responsibilities",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/5",
+    "current_merge": "dac44a101e5d675024f8b63e06904af258dc4c34",
+    "current_parents": [
+      "e391c119e86df84c820fc3e144f4fd180073e9bf",
+      "5b90354f0490d6f31801cc93cfa2557566fa1fbf"
+    ],
+    "content_tree": "15ecc5379475c24dc09af47861794da0f4f9149e",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 6,
+    "merged": true,
+    "state": "closed",
+    "head": "develop",
+    "head_sha": "c600d50e2edbecf8cf7a1efd692e469cb43c1d2b",
+    "base": "main",
+    "base_sha": "d0ff21e731120834feb14f9568654d9d21a07691",
+    "merge_commit_sha": "91b06cb8515428a50e25f3ba6d0f35d436b261d6",
+    "merged_at": "2027-01-01T05:28:44Z",
+    "title": "feat: Release the daily task manager",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/6",
+    "current_merge": "46392ad90a4719d429d4b57f693d94cddbf7fd59",
+    "current_parents": [
+      "00ae9f9269fc5d724171c1d53993cd0b9eb7d205",
+      "dac44a101e5d675024f8b63e06904af258dc4c34"
+    ],
+    "content_tree": "15ecc5379475c24dc09af47861794da0f4f9149e",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 7,
+    "merged": true,
+    "state": "closed",
+    "head": "fix/terminal-validation",
+    "head_sha": "b2d4850210e0752610d9139a721d176d27f9c9db",
+    "base": "develop",
+    "base_sha": "c600d50e2edbecf8cf7a1efd692e469cb43c1d2b",
+    "merge_commit_sha": "85b247cf9d49e9fdcef94136197e62fcdaa5ed1a",
+    "merged_at": "2027-01-01T05:41:39Z",
+    "title": "fix: Keep edits atomic and print consistent IDs across locales",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/7",
+    "current_merge": "2b27d81f16313dcc883be0baae6b727553a66f57",
+    "current_parents": [
+      "dac44a101e5d675024f8b63e06904af258dc4c34",
+      "677b90ca06faa77955e2e408a0a15a6034bbc7bb"
+    ],
+    "content_tree": "91d75342f4fd3d26e5680edfbbb2465ff0ecd44a",
+    "same_tree_as_recorded_merge": true
+  },
+  {
+    "number": 8,
+    "merged": true,
+    "state": "closed",
+    "head": "develop",
+    "head_sha": "85b247cf9d49e9fdcef94136197e62fcdaa5ed1a",
+    "base": "main",
+    "base_sha": "91b06cb8515428a50e25f3ba6d0f35d436b261d6",
+    "merge_commit_sha": "c3438340f3efe84f1392a497033a40e6d8028391",
+    "merged_at": "2027-01-01T05:41:48Z",
+    "title": "fix: Integrate terminal validation and regression tests",
+    "url": "https://github.com/sooofi2004/AUT_TODO/pull/8",
+    "current_merge": "f28930924d5cb47c1d197d602919210582d94249",
+    "current_parents": [
+      "46392ad90a4719d429d4b57f693d94cddbf7fd59",
+      "2b27d81f16313dcc883be0baae6b727553a66f57"
+    ],
+    "content_tree": "91d75342f4fd3d26e5680edfbbb2465ff0ecd44a",
+    "same_tree_as_recorded_merge": true
+  }
+]
