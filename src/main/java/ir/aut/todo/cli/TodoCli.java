@@ -94,7 +94,7 @@ public final class TodoCli {
         var rows = lists.summaries();
         if (rows.isEmpty()) out.println("هنوز فهرستی ندارید.");
         for (var row : rows) {
-            out.printf("#%d | %s | باقی‌مانده = %d%n",
+            out.printf(Locale.ROOT, "#%d | %s | باقی‌مانده = %d%n",
                     row.list().id(), row.list().name().value(), row.remaining());
         }
     }
@@ -115,7 +115,7 @@ public final class TodoCli {
     }
 
     private void show(Task task) {
-        out.printf("#%d | %s | %s | %s | %s%n", task.id(), task.title().value(),
+        out.printf(Locale.ROOT, "#%d | %s | %s | %s | %s%n", task.id(), task.title().value(),
                 task.priority().label(), task.due() == null ? "بدون مهلت" : task.due(),
                 task.done() ? "انجام‌شده" : "انجام‌نشده");
     }
@@ -128,7 +128,7 @@ public final class TodoCli {
         String title = change("عنوان جدید");
         String priority = change("اولویت جدید (کم، متوسط، زیاد)");
         String date = change("مهلت جدید (YYYY-MM-DD)");
-        if (date != null) date = date.strip().equals("-") ? "" : digits(date);
+        if (date != null) date = Text.trim(date).equals("-") ? "" : digits(date);
         show(tasks.edit(current.id(), title, priority, date));
     }
 

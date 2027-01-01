@@ -23,5 +23,6 @@ case "$mode" in
         compile -cp "$classes" @"$classes/test.txt"
         java -Dfile.encoding=UTF-8 -cp "$classes" ir.aut.todo.AcceptanceTest
         java -Dfile.encoding=UTF-8 -cp "$classes" ir.aut.todo.RepositoryTest
+        java -Dfile.encoding=UTF-8 -cp "$classes" ir.aut.todo.RegressionTest
         ;;
 esac
